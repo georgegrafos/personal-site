@@ -1,5 +1,13 @@
 ---
-const { title = "George Grafos' Website" } = Astro.props;
+interface Props {
+  title?: string | undefined;
+  description?: string | undefined;
+}
+
+const {
+  title = "George Grafos' Website",
+  description = "Full-stack developer based in Montreal, Canada.",
+} = Astro.props;
 ---
 
 <meta charset="utf-8" />
@@ -8,7 +16,4 @@ const { title = "George Grafos' Website" } = Astro.props;
 <link rel="icon" href="/favicon.ico" />
 <meta name="generator" content={Astro.generator} />
 <title>{title}</title>
-<meta
-    name="description"
-    content="Full-stack developer based in Montreal, Canada."
-/>
+<meta name="description" content={description} />
