@@ -1,8 +1,27 @@
+:root {
+  --white:   #F9F7F7;
+  --blue-100:  #DBE2EF;
+  --blue-200:  #BBE1FA;
+  --blue-500:  #3F72AF;
+  --blue-700:  #0F4C75;
+  --blue-800:  #112D4E;
+  --dark-grey: #1B262C;
+
+  --background-color: light-dark(var(--white), var(--dark-grey));
+  --text-color: light-dark(var(--dark-grey), var(--white));
+  --accent-color: light-dark(var(--blue-500), var(--blue-200));
+
+  color-scheme: light dark;
+}
+
 * {
   box-sizing: border-box;
 }
 
 body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font-family: system-ui, sans-serif;
   margin: 0;
   line-height: 1.5;
 }
