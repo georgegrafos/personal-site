@@ -1,0 +1,77 @@
+<header>
+  <div class="wrapper">
+    <div class="header-layout">
+      <h2>
+        <a class="logo" href="/">
+          George Grafos
+        </a>
+      </h2>
+      <nav class="navigation" aria-label="Navigation">
+        <ul>
+          <li>
+            <a href="/">Home</a>
+          </li>
+          <li>
+            <a href="/about">About</a>
+          </li>
+          <li>
+            <a href="/resume">Resume</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<style>
+  header {
+    margin-block: 2rem 1rem;
+    padding-inline: 1rem;
+  }
+
+  .header-layout {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+
+    text-align: center;
+    padding-block: 1rem;
+    border-block-end: 1px solid var(--blue-500);
+
+    @media (width > 800px) {
+      flex-direction: row;
+    }
+  }
+
+  .logo {
+    color: var(--text);
+    text-decoration: none;
+  }
+
+  .navigation ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  .navigation a {
+    color: var(--text);
+    font-weight: bold;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 3px;
+
+    &:hover,
+    &:focus-visible {
+      color: var(--background-color);
+      background-color: var(--text-color);
+    }
+  }
+</style>
