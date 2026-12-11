@@ -45,3 +45,9 @@ img {
   display: block;
   max-inline-size: 100%;
 }
+
+.wrapper {
+  max-inline-size: 1200px;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
